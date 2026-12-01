@@ -4,6 +4,7 @@ import "./globals.css";
 import localFont from "next/font/local";
 import Script from "next/script";
 import { LangProvider } from "@/contexts/LangContext";
+import PageTransition from "@/components/PageTransition";
 import { SITE_URL } from "@/utils/site";
 
 const lato = Lato({
@@ -75,7 +76,10 @@ export default function RootLayout({
       <body
         className={`${aquire.variable} ${lato.variable} antialiased w-full overflow-x-clip`}
       >
-        <LangProvider>{children}</LangProvider>
+        <LangProvider>
+          <PageTransition />
+          {children}
+        </LangProvider>
       </body>
     </html>
   );

@@ -53,7 +53,10 @@ const outils: { label: Dict; items: [string, string][] }[] = [
       ["Python", "/outils/python.svg"],
       ["Java", "/outils/java.svg"],
       ["PHP", "/outils/php.svg"],
+      ["Node.js", "/outils/nodejs.svg"],
       ["C", "/outils/c.png"],
+      ["C++", "/outils/cplusplus.svg"],
+      ["C#", "/outils/csharp.svg"],
       ["Bash", "/outils/bash.svg"],
       ["Linux", "/outils/linux.svg"],
     ],
@@ -63,7 +66,16 @@ const outils: { label: Dict; items: [string, string][] }[] = [
     items: [
       ["PostgreSQL", "/outils/postgresql.svg"],
       ["MySQL", "/outils/mysql.svg"],
+      ["MongoDB", "/outils/mongodb.svg"],
+      ["Cassandra", "/outils/cassandra.svg"],
       ["Hygraph", "/outils/hygraph.jpg"],
+    ],
+  },
+  {
+    label: { FRA: "Moteurs de jeu", ENG: "Game engines", SPA: "Motores de juego", DEU: "Spiele-Engines" },
+    items: [
+      ["Unreal Engine", "/outils/unrealengine.svg"],
+      ["Unity", "/outils/unity.svg"],
     ],
   },
   {
